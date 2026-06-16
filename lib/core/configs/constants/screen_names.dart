@@ -1,0 +1,35 @@
+class ScreenNames {
+  static const String signupAsWhoScreen = '/signupAsWhoScreen';
+  static const String signupAsPartnerScreen = '/signupAsPartnerScreen';
+  static const String loginScreen = '/loginScreen';
+  static const String resetPasswordScreen = '/resetPasswordScreen';
+  static const String signupAsUserFirstScreen = '/signupAsUserFirstScreen';
+  static const String signupAsUserSecondScreen = '/signupAsUserSecondScreen';
+  static const String verifyEmailScreen = '/verifyEmailScreen';
+  static const String chooseAvatarScreen = '/chooseAvatarScreen';
+  static const String homeScreen = '/homeScreen';
+  static const String pendingApprovalScreen = '/pendingApprovalScreen';
+  static const String rejectedScreen = '/rejectedScreen';
+  static const String adminMainScreen = '/adminMainScreen';
+  static const String partnersManagementScreen = '/partnersManagementScreen';
+  static const String userMainScreen = '/userMainScreen';
+  static const String userHomeScreen = '/userHomeScreen';
+  static const String awardsScreen = '/awardsScreen';
+  static const String partnerMainScreen = '/partnerMainScreen'; // ToDo: add partner main screen to routes
+  static const String userProfileScreen = '/userProfileScreen';
+  static const String partnerProfileScreen = '/partnerProfileScreen';
+  static const String addPostScreen = '/addPostScreen';
+  static const String editProfileScreen = '/editProfileScreen';
+  static const String postDetailsScreen = '/postDetailsScreen';
+  static const String adminPartnerProfileScreen = '/adminPartnerProfileScreen';
+  static const String adminPostDetailsScreen = '/adminPostDetailsScreen';
+  static const String partnerAddPostScreen = '/partnerAddPostScreen';
+  static const String partnerEditPostScreen = '/partnerEditPostScreen';
+  static const String leaderboardScreen = '/leaderboardScreen';
+  static const String challengesScreen = '/challengesScreen';
+  static const String rewardsScreen = '/rewardsScreen';
+  static const String usersListScreen = '/usersListScreen';
+  static const String otherUserProfileScreen = '/otherUserProfileScreen';
+  static const String qrCodeScreen = '/qrCodeScreen';
+  static const String scannerScreen = '/scannerScreen';
+}
