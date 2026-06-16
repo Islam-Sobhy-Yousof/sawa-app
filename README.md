@@ -1,16 +1,46 @@
-# sawa_app
+# sawa poc
 
-A new Flutter project.
+proof of concept for sawa, a platform that connects customers with restaurants and cafes through reviews, ratings, loyalty rewards, and promotional offers.
 
-## Getting Started
+## web
 
-This project is a starting point for a Flutter application.
+<p align="center">
+  <img src="web-view/web1.png" width="800">
+</p>
 
-A few resources to get you started if this is your first Flutter project:
+<p align="center">
+  <img src="web-view/web2.png" width="800">
+</p>
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+<p align="center">
+  <img src="web-view/web3.png" width="800">
+</p>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<p align="center">
+  <img src="web-view/web4.png" width="800">
+</p>
+
+<p align="center">
+  <img src="web-view/web5.png" width="800">
+</p>
+
+<p align="center">
+  <img src="web-view/web6.png" width="800">
+</p>
+
+## mobile
+
+<p align="center">
+  <img src="mobile-view/sawa-poc-1.png" width="250">
+  <img src="mobile-view/sawa-poc-2.png" width="250">
+</p>
+
+<p align="center">
+  <img src="mobile-view/sawa-poc-3.png" width="250">
+  <img src="mobile-view/sawa-poc-4.png" width="250">
+</p>
+
+## tech stack
+
+- flutter-web
+- dart
